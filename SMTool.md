@@ -25,7 +25,7 @@ If you provide a parameter of "true," `describe()` will return the same data as 
 
 Here is an example, displaying the description of an SMTool object (with title "Presidents") in a browser console:
 
-![Screenshot of Safari Developer Tools Console](/developers/reference/library/sm_files/describe.jpg)
+![Screenshot of Safari Developer Tools Console](http://www.sitemason.com/developers/reference/library/sm_files/describe.jpg)
 
 ```PHP
 $smCurrentTool->describe(); // prints data to the browser console as shown above. 
