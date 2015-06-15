@@ -197,12 +197,14 @@ Title | Value
 ###Information
 Returns the SMTool object for the Tool with the given slug.  Slugs are unique strings used to identify a Tool in your site.  getToolWithSlug() is used primarily as a means to quickly access a Tools' data for use with page callouts.
 
-     /* Suppose that you want to list the most-recent 5 news articles from your news page (News tool with the slug "news") on your home page. */ 
+```PHP
+/* Suppose that you want to list the most-recent 5 news articles from your news page (News tool with the slug "news") on your home page. */ 
+
+$newsCallout = $smCurrentSite->getToolWithSlug('news');
+$newsArticles = $newsCallout->getItemsWithLimitAndOffset(5,0);
      
-     $newsCallout = $smCurrentSite->getToolWithSlug('news');
-     $newsArticles = $newsCallout->getItemsWithLimitAndOffset(5,0);
-     
-     // $newsArticles is an array of SMTool objects 
+// $newsArticles is an array of SMTool objects 
+```
 
 ##getURL
 
