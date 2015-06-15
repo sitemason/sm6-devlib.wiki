@@ -173,10 +173,10 @@ As of version 6.0 there are some restrictions for large data sets that prevent t
 $items = $tool->getItemsWithlimitAndOffset(2,1); 
 foreach ($items as $item) { echo $item->getTitle() .'<br>'; }  
 
-/* prints: ​ 
+/* prints:
 
-Title 2 
-Title 3  
+Title 2
+Title 3
 
 */
 ```
