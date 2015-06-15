@@ -107,10 +107,10 @@ This method is generally called from $smCurrentSite and/or $smCurrentFolder.  He
 
 A website has a two-level hierarchy: the first level ($smCurrentSite) includes a Folder for the "About Us" section with two pages inside that folder: "About" and "Contact Us".  This website has primary navigation in the header (containing the pages at the first level) and, when the user is visiting something in the "About Us" section, second-level navigation in the left callout.  In this scenario, you'd call $smCurrentSite->getNavigationTools() to create the primary navigation.  When the user is in a subfolder (like the "About Us" section, where $smCurrentFolder is the "About Us" Folder), you would call $smCurrentFolder->getNavigationTools() to create the secondary navigation for the About Us section's left callout.
 
+```PHP
 $tools = $smCurrentSite->getNavigationTools();
 /* Note: $tool could be either an SMTool or SMFolder object, but the following methods  critical to navigation work with both objects. */ 
 
-```PHP
 // print out a list with the top-level navigation
     echo '<ul>';
     foreach ($tools as $tool) { echo '<li>';
