@@ -22,6 +22,7 @@
 *   [Overview](https://github.com/sitemason/sm6-devlib/wiki/SMFolder#overview)
 *   [shouldIncludeInNavigation](https://github.com/sitemason/sm6-devlib/wiki/SMFolder#shouldincludeinnavigation)
 *   [shouldIncludeInSiteMap](https://github.com/sitemason/sm6-devlib/wiki/SMFolder#shouldincludeinsiteMap)
+
 ##SMTool
 *   [describe](https://github.com/sitemason/sm6-devlib/wiki/SMTool#describe)
 *   [getCumulativeWindowTitle](https://github.com/sitemason/sm6-devlib/wiki/SMTool#getcumulativeqindowtitle)
