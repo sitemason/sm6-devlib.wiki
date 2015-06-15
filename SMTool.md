@@ -99,7 +99,7 @@ Title | Value
 **Availability** | 6.0.6
 
 ###Information
-Returns the FoxyCart Subdomain ([your store's name].foxycart.com) as defined in FoxyCart and in your Store's FoxyCart settings panel.
+Returns the FoxyCart Subdomain (`[your store's name].foxycart.com`) as defined in FoxyCart and in your Store's FoxyCart settings panel.
 
 ##getImportantItems
 
@@ -179,7 +179,7 @@ Title 2
 Title 3  
 
 */ 
-```PHP
+```
 
 ##getItemsWithTagInTagGroupWithTitle
 
