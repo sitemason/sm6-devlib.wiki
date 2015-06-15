@@ -178,7 +178,7 @@ foreach ($items as $item) { echo $item->getTitle() .'<br>'; }
 Title 2 
 Title 3  
 
-*/ 
+*/
 ```
 
 ##getItemsWithTagInTagGroupWithTitle
