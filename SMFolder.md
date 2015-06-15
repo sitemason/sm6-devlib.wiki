@@ -7,7 +7,7 @@ In fact, the entire website itself is a Folder ($smCurrentSite or the "root fold
 
 ##getCopyright
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getCopyright ()
 **Return value** | The copyright setting's data
@@ -18,7 +18,7 @@ Returns the copyright data, as set in the Folder's settings panel.
 
 ##getFolder
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (SMFolder) getFolder ()
 **Return value** | An SMFolder object or null
@@ -29,7 +29,7 @@ Essentially identical to SMTool's getFolder method, this getFolder() method retu
 
 ##getFooter
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getFooter ()
 **Return value** | The footer setting's data
@@ -40,7 +40,7 @@ Returns the footer data, as set in the Folder's settings panel.
 
 ##getFullPath
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getFullPath ()
 **Return value** | The full path for the Folder
@@ -50,7 +50,7 @@ Returns the full path for the Folder, based on the root of the website.
 
 ##getGoogleAnalyticsID
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getGoogleAnalyticsID ()
 **Return value** | The Google Analytics ID
@@ -61,7 +61,7 @@ Returns the Google Analytics ID data, as set in the Folder's settings panel.
 
 ##getGoogleVerificationCode
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getGoogleVerificationCode ()
 **Return value** | The Google Verification Code setting's value
@@ -72,7 +72,7 @@ Returns the Google Verification Code, as set in the Folder's settings panel.
 
 ##getMetaDescription
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getMetaDescription ()
 **Return value** | The Meta Description setting's data
@@ -83,7 +83,7 @@ Returns the meta description data, as set in the Folder's settings panel.
 
 ##getMetaKeywords
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getMetaKeywords ()
 **Return value** | The Meta Keywords setting's data
@@ -94,7 +94,7 @@ Returns the meta keywords data, as set in the Folder's settings panel.
 
 ##getNavigationTools
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (array) getNavigationTools ()
 **Return value** | An array of SMTool (and SMFolder) objects
@@ -120,7 +120,7 @@ A website has a two-level hierarchy: the first level ($smCurrentSite) includes a
 
 ##getNextNavigationTool
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (SMTool) getNextNavigationTool (bool)
 **Parameters** | An optional boolean to enable looping
@@ -136,7 +136,7 @@ By default, `getNextNavigationToo` does not loop, so if `$smCurrentTool` is the 
 
 ##getPreviousNavigationTool
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (SMTool) getPreviousNavigationTool (bool)
 **Parameters** | An optional boolean to enable looping
@@ -152,7 +152,7 @@ By default, `getPreviousNavigationTool` does not loop, so if `$smCurrentTool` is
 
 #getTitle
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getTitle ()
 **Return value** | The SMFolder's title property
@@ -163,7 +163,7 @@ Returns the title property for the SMFolder, as defined in the Folder's Settings
 
 ##getTools
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (array) getTools ()
 **Return value** | An array of SMTool and SMFolder objects
@@ -174,7 +174,7 @@ Returns an array of Tools (and potentially Folders) belonging to this Folder.  O
 
 ##getToolType
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getToolType ()
 **Return value** | "folder"
@@ -185,7 +185,7 @@ Just like SMTool's `getToolType()` method, it returns the type of the Tool.  Tho
 
 ##getToolWithSlug
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (SMTool) getToolWithSlug (string)
 **Parameters** | A Tool's "slug" property
@@ -204,7 +204,7 @@ Returns the SMTool object for the Tool with the given slug.  Slugs are unique st
 
 ##getURL
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getURL ()
 **Return value** | The URL of the Folder
@@ -215,7 +215,7 @@ Returns the URL of the Sitemason Folder.
 
 ##getWindowTitle
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (string) getWindowTitle ()
 **Return value** | The window title setting
@@ -226,7 +226,7 @@ Returns the "Window Title" setting, as defined in the Tool's Settings panel.
 
 ##hasNavigationTools
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (bool) hasNavigationTools ()
 **Return value** | True or False
@@ -237,7 +237,7 @@ Returns true or false, depending on whether the Folder has one or more Tools (wi
 
 ##isCurrentlyDisplayed
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (bool) isCurrentlyDisplayed ()
 **Return value** | A boolean
@@ -248,7 +248,7 @@ Returns a boolean depending on whether or not the current Folder is contained in
 
 ##isRootFolder
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (bool) isRootFolder ()
 **Return value** | A boolean
@@ -259,7 +259,7 @@ Returns true or false depending on whether or not the SMFolder is the root folde
 
 ##shouldIncludeInNavigation
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (bool) shouldIncludeInNavigation ()
 **Return value** | A boolean
@@ -270,7 +270,7 @@ Returns true or false, depending on whether or not the folder has been designate
 
 ##shouldIncludeInSiteMap
 
-Parameter | Value
+Title | Value
 --- | ---
 **Declaration** | (bool) shouldIncludeInSiteMap ()
 **Return value** | A boolean
@@ -278,4 +278,3 @@ Parameter | Value
 
 ###Information
 Returns true or false, depending on whether or not the folder has been flagged for inclusion in the site map.
-
