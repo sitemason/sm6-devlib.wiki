@@ -122,7 +122,49 @@
 ##SMFile
 *	[getCaption](https://github.com/sitemason/sm6-devlib/wiki/SMFile#getCaption)
 *	[getFilename](https://github.com/sitemason/sm6-devlib/wiki/SMFile#getFilename)
-*	[](https://github.com/sitemason/sm6-devlib/wiki/SMFile#)
+*	[getURL](https://github.com/sitemason/sm6-devlib/wiki/SMFile#getURL)
 
+##SMImage
+*	[getAlt](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getAlt)
+*	[getCaption](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getCaption)
+*	[getCopyright](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getCopyright)
+*	[getCreationTimestamp](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getCreationTimestamp)
+*	[getFilename](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getFilename)
+*	[getFileSize](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getFileSize)
+*	[getImageSizeWithLabel](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getImageSizeWithLabel)
+*	[getKey](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getKey)
+*	[getParentItem](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getParentItem)
+*	[getTitle](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getTitle)
+*	[getURL](https://github.com/sitemason/sm6-devlib/wiki/SMImage#getURL)
 
-*	[](https://github.com/sitemason/sm6-devlib/wiki/SMFile#)
+##SMImageSize
+*	[getAlt](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getAlt)
+*	[getCaption](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getCaption)
+*	[getCopyright](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getCopyright)
+*	[getFileSize](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getFileSize)
+*	[getHeight](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getHeight)
+*	[getImage](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getImage)
+*	[getLabel](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getLabel)
+*	[getTitle](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getTitle)
+*	[getURL](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getURL)
+*	[getWidth](https://github.com/sitemason/sm6-devlib/wiki/SMImageSize#getWidth)
+
+##SMLocation
+*	[getAddress1](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getAddress1)
+*	[getAddress2](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getAddress2)
+*	[getCity](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getCity)
+*	[getCoordinatesInDecimalDegrees](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getCoordinatesInDecimalDegrees)
+*	[getLatitude](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getLatitude)
+*	[getLongitude](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getLongitude)
+*	[getState](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getState)
+*	[getZip](https://github.com/sitemason/sm6-devlib/wiki/SMLocation#getZip)
+
+##SMTag
+*	[getDescription](https://github.com/sitemason/sm6-devlib/wiki/SMTag#getDescription)
+*	[getKey](https://github.com/sitemason/sm6-devlib/wiki/SMTag#getKey)
+*	[getTitle](https://github.com/sitemason/sm6-devlib/wiki/SMTag#getTitle)
+
+##SMTagGroup
+*	[getDescription](https://github.com/sitemason/sm6-devlib/wiki/SMTagGroup#getDescription)
+*	[getTags](https://github.com/sitemason/sm6-devlib/wiki/SMTagGroup#getTags)
+*	[getTitle](https://github.com/sitemason/sm6-devlib/wiki/SMTagGroup#getTitle)
