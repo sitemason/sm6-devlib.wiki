@@ -5,11 +5,8 @@
 Title | Value
 --- | --- 
 **Declaration** | (string) getCaption ()
-**Return value** | The caption
+**Return value** | The File's caption field
 **Availability** | 6.0
-
-###Information
-Returns the data in the caption field.
 
 ##getFilename
 

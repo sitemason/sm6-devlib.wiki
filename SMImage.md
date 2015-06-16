@@ -5,33 +5,24 @@
 Title | Value
 --- | --- 
 **Declaration** | (string) getAlt ()
-**Return value** | A string
+**Return value** | The Image's alt field data
 **Availability** | 6.0
-
-###Information
-Returns the data in the "alt" field of the Picture tab.
 
 ##getCaption
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getCaption ()
-**Return value** | A string
+**Return value** | The Image's caption field data
 **Availability** | 6.0
-
-###Information
-Returns the data in the "Caption" field of the Picture tab.
 
 ##getCopyright
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getCopyright ()
-**Return value** | A string
+**Return value** | The Image's copyright field data
 **Availability** | 6.0
-
-###Information
-Returns the data in the "Copyright" field in the Picture tab.
 
 ##getCreationTimestamp
 
@@ -49,22 +40,16 @@ Returns the timestamp of when the file was created in Sitemason.  The timestamp 
 Title | Value
 --- | --- 
 **Declaration** | (string) getFilename ()
-**Return value** | A string
+**Return value** | The Image's filename
 **Availability** | 6.0
-
-###Information
-Returns the filename of the file.
 
 ##getFileSize
 
 Title | Value
 --- | --- 
 **Declaration** | (int) getFileSize ()
-**Return value** | An integer
+**Return value** | The size of the Image in bytes
 **Availability** | 6.0
-
-###Information
-Returns the size of image (file) in bytes.
 
 ##getImageSizeWithLabel
 
@@ -96,22 +81,16 @@ See the overview of Sitemason Image Management for further details on SMImage vs
 Title | Value
 --- | --- 
 **Declaration** | (SMItem) getParentItem ()
-**Return value** | An SMItem object
+**Return value** | The SMItem object to which the Image belongs
 **Availability** | 6.0
-
-###Information
-Returns the SMItem that the image belongs to.
 
 ##getTitle
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getTitle ()
-**Return value** | A string
+**Return value** | The Image's title field data
 **Availability** | 6.0
-
-###Information
-Returns the data in the "Title" field in the Picture tab.
 
 ##getURL
 
