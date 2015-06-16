@@ -10,11 +10,8 @@ In fact, the entire website itself is a Folder ($smCurrentSite or the "root fold
 Title | Value
 --- | ---
 **Declaration** | (string) getCopyright ()
-**Return value** | The copyright setting's data
+**Return value** | The copyright data, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the copyright data, as set in the Folder's settings panel.
 
 ##getFolder
 
@@ -32,11 +29,8 @@ Essentially identical to SMTool's getFolder method, this getFolder() method retu
 Title | Value
 --- | ---
 **Declaration** | (string) getFooter ()
-**Return value** | The footer setting's data
+**Return value** | The footer data, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the footer data, as set in the Folder's settings panel.
 
 ##getFullPath
 
@@ -44,6 +38,7 @@ Title | Value
 --- | ---
 **Declaration** | (string) getFullPath ()
 **Return value** | The full path for the Folder
+**Availability** | 6.0
 
 ###Information
 Returns the full path for the Folder, based on the root of the website.
@@ -53,44 +48,32 @@ Returns the full path for the Folder, based on the root of the website.
 Title | Value
 --- | ---
 **Declaration** | (string) getGoogleAnalyticsID ()
-**Return value** | The Google Analytics ID
+**Return value** | The Google Analytics ID, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the Google Analytics ID data, as set in the Folder's settings panel.
 
 ##getGoogleVerificationCode
 
 Title | Value
 --- | ---
 **Declaration** | (string) getGoogleVerificationCode ()
-**Return value** | The Google Verification Code setting's value
+**Return value** | The Google Verification Code, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the Google Verification Code, as set in the Folder's settings panel.
 
 ##getMetaDescription
 
 Title | Value
 --- | ---
 **Declaration** | (string) getMetaDescription ()
-**Return value** | The Meta Description setting's data
+**Return value** | The Meta Description data, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the meta description data, as set in the Folder's settings panel.
 
 ##getMetaKeywords
 
 Title | Value
 --- | ---
 **Declaration** | (string) getMetaKeywords ()
-**Return value** | The Meta Keywords setting's data
+**Return value** | The Meta Keywords data, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the meta keywords data, as set in the Folder's settings panel.
 
 ##getNavigationTools
 
@@ -160,9 +143,6 @@ Title | Value
 **Return value** | The SMFolder's title property
 **Availability** | 6.0
 
-###Information
-Returns the title property for the SMFolder, as defined in the Folder's Settings panel.
-
 ##getTools
 
 Title | Value
@@ -214,26 +194,20 @@ Title | Value
 **Return value** | The URL of the Folder
 **Availability** | 6.0
 
-###Information
-Returns the URL of the Sitemason Folder.
-
 ##getWindowTitle
 
 Title | Value
 --- | ---
 **Declaration** | (string) getWindowTitle ()
-**Return value** | The window title setting
+**Return value** | The window title setting, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the "Window Title" setting, as defined in the Tool's Settings panel.
 
 ##hasNavigationTools
 
 Title | Value
 --- | ---
 **Declaration** | (bool) hasNavigationTools ()
-**Return value** | True or False
+**Return value** | A boolean
 **Availability** | 6.0.5
 
 ###Information
@@ -248,7 +222,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns a boolean depending on whether or not the current Folder is contained in the path (or breadcrumb trail) of the page viewed by the site visitor. Note: this property is only set as part of SMFolder's getNavigationTools() method, as it is intended for navigation purposes only.
+Returns a boolean depending on whether or not the current Folder is contained in the path (or breadcrumb trail) of the page viewed by the site visitor. Note: this property is only set as part of SMFolder's `getNavigationTools()` method, as it is intended for navigation purposes only.
 
 ##isRootFolder
 
@@ -259,7 +233,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true or false depending on whether or not the SMFolder is the root folder (the site-level folder).  If true, the folder in question is the same as the SMFolder object contained in $smCurrentSite.  Another differentiation of the root folder is that the root folder will have a null value for the "folder" property (since the root folder will not have a parent folder).  However, isRootFolder() is generally an easier way to establish whether or not the folder in question is the root.
+Returns true or false depending on whether or not the SMFolder is the root folder (the site-level folder).  If true, the folder in question is the same as the SMFolder object contained in `$smCurrentSite`.  Another differentiation of the root folder is that the root folder will have a null value for the "folder" property (since the root folder will not have a parent folder).  However, `isRootFolder()` is generally an easier way to establish whether or not the folder in question is the root.
 
 ##shouldIncludeInNavigation
 
