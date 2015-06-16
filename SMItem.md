@@ -9,7 +9,7 @@ Title | Value
 **Availability** | 6.0.13
 
 ###Information
-Returns the Access setting as defined in Sitemason's administration interface.
+Returns the Access setting ("public", "private", or "protected") as defined in Sitemason's administration interface.
 
 ##getAlternateSource
 
@@ -49,22 +49,16 @@ Returns the "Alternate URL" (or "Article URL") value as defined in the Item's De
 Title | Value
 --- | --- 
 **Declaration** | (string) getAuthorEmailAddress ()
-**Return value** | A string (email address)
+**Return value** | The "Author Email Address" property
 **Availability** | 6.0
-
-###Information
-Returns the value for the "Author Email Address" property.
 
 ##getAuthorName
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getAuthorName ()
-**Return value** | The author's name (string)
+**Return value** | The Author Name property
 **Availability** | 6.0
-
-###Information
-Returns the Author Name property's value.
 
 ##getBody
 
@@ -99,7 +93,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns the current quantity of the product (SMItem) on hand, as indicated in the Sitemason interface.  Generally this is only used when shouldTrackQuantity is enabled.
+Returns the current quantity of the product (SMItem) on hand, as indicated in the Sitemason interface.  Generally this is only used when `shouldTrackQuantity` is enabled.
 
 ##getCustomFieldWithKey
 
@@ -144,22 +138,16 @@ YYYY-MM-DD HH:II:SS
 Title | Value
 --- | --- 
 **Declaration** | (SMFile) getFile ()
-**Return value** | An SMFile object
+**Return value** | The SMFile object associated with the Item
 **Availability** | 6.0.3
-
-###Information
-Returns the file (SMFile object) associated with the Item.
 
 ##getFiles
 
 Title | Value
 --- | --- 
 **Declaration** | (array) getFiles ()
-**Return value** | An array of SMFile objects
+**Return value** | An array of the SMFile objects associated with the Item
 **Availability** | 6.0
-
-###Information
-Returns an array containing all of the SMFile objects associated with the Item.
 
 ##getFormattedPrice
 
@@ -279,41 +267,29 @@ Title | Value
 **Return value** | The maximum quantity allowed per order
 **Availability** | 6.0.6
 
-###Information
-Returns an integer representing the maximum quantity of the item that the user is allowed to order (per order).
-
 ##getMetaDescription
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getMetaDescription ()
-**Return value** | The meta description string, if entered
+**Return value** | The Item-level meta description property, if entered
 **Availability** | 6.0.16
-
-###Information
-Returns the SMItem-level meta description property.
 
 ##getMetaKeywords
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getMetaKeywords ()
-**Return value** | The meta keywords property
+**Return value** | The Item-level meta keywords property, if entered
 **Availability** | 6.0.16
-
-###Information
-Returns the SMItem-level meta keywords property.
 
 ##getMinimumQuantityAllowedInCart
 
 Title | Value
 --- | --- 
 **Declaration** | (int) getMinimumQuantityAllowedInCart ()
-**Return value** | The minimum quantity of the item per order
+**Return value** | The minimum quantity allowed per order
 **Availability** | 6.0.6
-
-###Information
-Returns an integer representing the minimum quantity of the item that the user is allowed to order (per order).
 
 ##getNextItem
 
@@ -388,11 +364,8 @@ if ($myWidget->shouldTrackQuantity() && $myWidget->getCurrentQuantity() == 0) {
 Title | Value
 --- | --- 
 **Declaration** | (string) getProductCode ()
-**Return value** | The Item's Product Code
+**Return value** | The Item's Product Code, set from the Sitemason administration interface
 **Availability** | 6.0.6
-
-###Information
-Returns the Product Code for the Item, as set in the Sitemason administration interface.
 
 ##getSequence
 
@@ -402,19 +375,13 @@ Title | Value
 **Return value** | The number of times the Item has been updated
 **Availability** | 6.0.10
 
-###Information
-Returns an integer representing the number of times this Item has been updated.
-
 ##getShippingAndDiscountCategory
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getShippingAndDiscountCategory ()
-**Return value** | The shipping/discount category
+**Return value** | The shipping/discount category, set from the Sitemason administration interface
 **Availability** | 6.0.6
-
-###Information
-Returns the Shipping/Discount Category as defined in the Sitemason administration interface.
 
 ##getStartTimestamp
 
@@ -437,30 +404,21 @@ Title | Value
 **Return value** | The Item's subtitle property
 **Availability** | 6.0
 
-###Information
-Returns the subtitle property for the Item.
-
 ##getSummary
 
 Title | Value
 --- | --- 
 **Declaration** | (string) getSummary ()
-**Return value** | The item's summary
+**Return value** | The Item's summary value
 **Availability** | 6.0
-
-###Information
-Returns the Item's summary value.
 
 ##getTags
 
 Title | Value
 --- | --- 
 **Declaration** | (array) getTags ()
-**Return value** | An array of SMTag objects
+**Return value** | An array of the SMTag objects associated with this Item
 **Availability** | 6.0
-
-###Information
-Returns an array of all Tags (SMTags) associated with this Item.
 
 ##getTagsInTagGroupWithTitle
 
@@ -495,11 +453,8 @@ echo '<img src="'. $thumb->getURL() .'" title="'. $thumb->getTitle() .'" />';
 Title | Value
 --- | --- 
 **Declaration** | (string) getTitle ()
-**Return value** | A string
+**Return value** | The Item's title property
 **Availability** | 6.0
-
-###Information
-Returns the "title" property of the Item.
 
 ##getTitlesOfTags
 
@@ -529,11 +484,8 @@ This method is useful if you're looking for only the titles of the Tags assigned
 Title | Value
 --- | --- 
 **Declaration** | (SMTool) getTool ()
-**Return value** | An SMTool object
+**Return value** | The SMTool object this Item belongs to
 **Availability** | 6.0
-
-###Information
-Returns the tool (SMTool object) that this Item belongs to.
 
 ##getURL
 
@@ -582,7 +534,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true/false depending on whether or not the Item contains a tag (SMTag) with the given title (the Tag's "title" property matches the given string).
+Returns true or false depending on whether or not the Item contains a tag (SMTag) with the given title (the Tag's "title" property matches the given string).
 
 ##isApproved
 
@@ -604,7 +556,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true/false based on whether or not the Item has been flagged as important, which is simply a flexible flag used for any purpose the website implementation might need.
+Returns true or false based on whether or not the Item has been flagged as important, which is simply a flexible flag used for any purpose the website implementation might need.
 
 ##isLead
 
@@ -615,7 +567,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true/false depending on whether or not the Item has been flagged as a "Lead Item," which is simply a flexible flag used for implementation purposes.
+Returns true or false depending on whether or not the Item has been flagged as a "Lead Item," which is simply a flexible flag used for implementation purposes.
 
 ##isLive
 
@@ -665,7 +617,7 @@ Title | Value
 **Availability** | 6.0.9
 
 ###Information
-Returns a boolean depending on whether the Should Prevent Backorder option is selected for the Product (SMItem).
+Returns true or false depending on whether the Should Prevent Backorder option is selected for the Product (SMItem).
 
 ##shouldTrackQuantity
 

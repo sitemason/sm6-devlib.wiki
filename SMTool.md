@@ -84,11 +84,8 @@ Returns the SMFolder object for the Folder that contains this Tool.  Every Tool 
 Title | Value
 --- | ---
 **Declaration** | (string) getFoxyCartAPIKey ()
-**Return value** | The FoxyCart API Key
+**Return value** | The FoxyCart API Key, from the Store's FoxyCart settings
 **Availability** | 6.0.6
-
-###Information
-Returns the FoxyCart API Key, as defined in FoxyCart (and set in the Store's FoxyCart settings panel).
 
 ##getFoxyCartSubdomain
 
@@ -227,22 +224,16 @@ if ($smCurrentTool->getLayout() == '2 Column') { // use the two-column layout fo
 Title | Value
 --- | ---
 **Declaration** | (string) getMetaDescription ()
-**Return value** | The Tool's meta description value
+**Return value** | The Tool's meta description value, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the meta description property, as entered in the Tool's Settings panel.
 
 ##getMetaKeywords
 
 Title | Value
 --- | ---
 **Declaration** | (string) getMetaKeywords ()
-**Return value** | The Tool's meta keywords value
+**Return value** | The Tool's meta keywords value, from the settings panel
 **Availability** | 6.0
-
-###Information
-Returns the Meta Keywords property, as defined in the Tool's settings panel.
 
 ##getNavigationTools
 
@@ -273,11 +264,8 @@ Returns the total number of Items contained in the Tool (disregarding any parame
 Title | Value
 --- | ---
 **Declaration** | (SMItem) getRandomItem ()
-**Return value** | An SMItem object
+**Return value** | A random SMItem object from all Items in the tool.
 **Availability** | 6.0
-
-###Information
-Returns a random Item from amongst all Items in the tool.
 
 ##getRandomItems
 
@@ -299,15 +287,13 @@ Title | Value
 **Return value** | The Tool's slug value
 **Availability** | 6.0
 
-###Information
-Returns the slug value assigned to the Tool.
-
 ##getTagGroups
 
 Title | Value
 --- | ---
 **Declaration** | (array) getTagGroups ()
 **Return value** | An array of SMTagGroup objects
+**Availability** | 6.0
 
 ###Information
 Returns an array of all Tag Groups (SMTagGroup objects) belonging to this Tool.
@@ -363,11 +349,8 @@ Returns an array of SMTag objects representing all Tags in the Tag Group with th
 Title | Value
 --- | ---
 **Declaration** | (string) getTitle ()
-**Return value** | The SMTool's title
+**Return value** | The SMTool's title value
 **Availability** | 6.0
-
-###Information
-Returns the Tool's "title" value.
 
 ##getTitlesOfTagsInTagGroupWithTitle
 
@@ -399,9 +382,6 @@ Title | Value
 **Declaration** | (string) getURL ()
 **Return value** | The URL of the tool
 **Availability** | 6.0
-
-###Information
-Returns the URL of the Tool.
 
 ##getView
 
@@ -506,7 +486,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true/false depending on whether or not the Tool has been set to be included in the website's navigation structure.
+Returns true or false depending on whether or not the Tool has been set to be included in the website's navigation structure.
 
 ##shouldIncludeInSiteMap
 
@@ -517,7 +497,7 @@ Title | Value
 **Availability** | 6.0
 
 ###Information
-Returns true/false depending on whether or not the Tool has been flagged to be included in the website's site map.  This is set in the Tool's Settings panel.
+Returns true or false depending on whether or not the Tool has been flagged to be included in the website's site map.  This is set in the Tool's Settings panel.
 
 ##sortItemsByKeyWithOrder
 
@@ -539,4 +519,4 @@ The second parameter (order) is either:
 - "descending" (default)
 - The default values are set so that the most current (or future-most) Item is first in the array of Items.
 
-If you need to sort by using this method, be sure to call it before calling getItems().
+If you need to sort by using this method, be sure to call it before calling `getItems()`.
