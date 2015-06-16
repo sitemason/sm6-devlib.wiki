@@ -63,3 +63,37 @@
 *   [shouldIncludeInNavigation](https://github.com/sitemason/sm6-devlib/wiki/SMTool#shouldincludeinnavigation)
 *   [shouldIncludeInSiteMap](https://github.com/sitemason/sm6-devlib/wiki/SMTool#shouldincludeinsitemap)
 *   [sortItemsByKeyWithOrder](https://github.com/sitemason/sm6-devlib/wiki/SMTool#sortitemsbykeywithorder)
+
+##SMItem
+*	[getAccess](https://github.com/sitemason/sm6-devlib/wiki/SMItem#getAccess)
+*	[getAlternateSource](https://github.com/sitemason/sm6-devlib/wiki/SMItem#getAlternateSource)
+*	[getAlternateSourceURL](https://github.com/sitemason/sm6-devlib/wiki/SMItem#getAlternateSourceURL)
+*	[getAlternateURL](https://github.com/sitemason/sm6-devlib/wiki/SMItem#getAlternateURL)
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMItem#
