@@ -118,3 +118,11 @@
 *	[setTimes](https://github.com/sitemason/sm6-devlib/wiki/SMItem#setTimes)
 *	[shouldPreventBackorder](https://github.com/sitemason/sm6-devlib/wiki/SMItem#shouldPreventBackorder)
 *	[shouldTrackQuantity](https://github.com/sitemason/sm6-devlib/wiki/SMItem#shouldTrackQuantity)
+
+##SMFile
+*	[getCaption](https://github.com/sitemason/sm6-devlib/wiki/SMFile#getCaption)
+*	[getFilename](https://github.com/sitemason/sm6-devlib/wiki/SMFile#getFilename)
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMFile#)
+
+
+*	[](https://github.com/sitemason/sm6-devlib/wiki/SMFile#)
